@@ -1,0 +1,247 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #F2F9FE;
+    font-family: "Poppins", sans-serif;
+}
+
+.dark-mode .header ul li,
+.dark-mode .hero label,
+.dark-mode .hero h1,
+.dark-mode .hero .hero-txt,
+.dark-mode .hero .flex {
+    color: white;
+}
+
+.dark-mode {
+    background-color: #111729;
+}
+
+/* HEADER SECTION  */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 5rem;
+}
+
+.header ul {
+    display: flex;
+}
+
+.header ul li {
+    list-style: none;
+    margin: 20px;
+    font-size: 1rem;
+    color: #223344;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.header ul li:hover {
+    transition: color 0.2s ease-in-out;
+    color: #2A4DD0;
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+}
+
+.header ul .blue {
+    color: #2A4DD0;
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+}
+
+.light-dark-btn {
+    background-color: #223344;
+    border: 2px solid #223344;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0.5rem;
+}
+
+.light-dark-btn button {
+    background-color: transparent;
+    outline: none;
+    border-style: none;
+    font-size: 0.875rem;
+    cursor: pointer;
+}
+
+
+.dark {
+    display: block;
+    width: 100%;
+    border-radius: 50%;
+    filter: invert(1);
+}
+
+
+/* MAIN SECTION  */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem 5rem;
+}
+
+.hero label {
+    display: inline-block;
+    color: #223344;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.hero h1 {
+    font-size: 3.75rem;
+    max-width: 350px;
+    color: #223344;
+    margin-bottom: 1rem;
+}
+
+.hero .hero-txt {
+    font-size: 1.125rem;
+    color: #223344;
+    font-weight: 600;
+    max-width: 600px;
+    margin-bottom: 1.2rem;
+}
+
+.hero .started {
+    padding: 1rem 2rem;
+    border-style: none;
+    background-color: #2A4DD0;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 12px;
+    margin-right: 1rem;
+    cursor: pointer;
+}
+
+.hero .started:hover {
+    transition: 0.2s ease-in;
+    background-color: #111729;
+    color: #2A4DD0;
+
+}
+
+.hero .demo {
+    color: #2A4DD0;
+    border-style: none;
+    text-decoration: underline;
+    font-size: 1rem;
+    background-color: transparent;
+    font-weight: 700;
+    text-decoration-thickness: 3px;
+    cursor: pointer;
+}
+
+.hero .flex {
+    display: flex;
+    align-items: center;
+    margin-top: 3rem;
+    color: #223344;
+    font-weight: 600;
+}
+
+.hero .no-credit {
+    display: flex;
+    align-items: center;
+    margin-right: 1rem;
+    gap: 0.5rem;
+}
+
+.hero .no-software {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.main-img-right img {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+@media (max-width: 640px) {
+    .hero {
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column-reverse;
+        padding: 0;
+    }
+
+    .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0;
+    }
+
+    .header{
+        padding: 1rem;
+    }
+
+    .header ul li {
+        display: none;
+    }
+
+    .main-img-right img {
+        max-width: 250px;
+    }
+
+    .hero{
+        padding-inline: 1rem;
+    }
+
+    .hero label {
+        font-size: 0.8rem;
+        margin-bottom: 1rem;
+    }
+
+    .hero h1 {
+        font-size: 1.5rem;
+        max-width: 300px;
+    }
+
+    .hero .hero-txt {
+        font-size: 0.8rem;
+        max-width: 600px;
+        margin-bottom: 1.2rem;
+    }
+
+    .hero .started {
+        padding: 0.8rem 1rem;
+        font-size: 1rem;
+        border-radius: 8px;
+    }
+
+    .hero .flex {
+        display: flex;
+        align-items: start;
+        flex-direction: column;
+        gap: 0.5rem;
+        margin-top: 1.3rem;
+    }
+
+    .hero .no-credit {
+        display: flex;
+        align-items: center;
+        margin-right: 1rem;
+        gap: 0.5rem;
+    }
+
+    .hero .no-software {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+}
